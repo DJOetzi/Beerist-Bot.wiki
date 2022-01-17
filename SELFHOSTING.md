@@ -1,0 +1,2 @@
+# GUIDE FOR SELFHOSTING
+## Windows
