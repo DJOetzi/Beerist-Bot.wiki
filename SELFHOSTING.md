@@ -1,11 +1,14 @@
 # GUIDE FOR SELFHOSTING
 
+## Windows
+
 ### REQUIREMENTS
 - a Visual Studio 2019 or later installation + CPP desktop dev modules
 - DPP Version 9.0.16
 - CURL to be installed on your machine
 
-## Windows
+### INSTRUCTIONS
+
 1. clone source using `git clone https://github.com/Progame03/Beerist-Bot.git`
 2. open the project file (.sln) in visual studio
 3. make sure to link **DPP Version 9.0.16**(will get updated ASAP) correctly (guide for it is [here](https://dpp.dev/build-a-discord-bot-windows-visual-studio.html))
