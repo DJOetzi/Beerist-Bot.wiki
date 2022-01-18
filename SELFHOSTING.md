@@ -23,6 +23,7 @@
 ### REQUIREMENTS
 
 - GCC installation that supports C++ 17
+- DPP Version 9.0.16
 - CMake 3.22
 - CURL to be installed on your machine
 - git
