@@ -16,3 +16,13 @@
 5. add all required parameters to `baseconfig.json`
 6. start up the bot using the local windows debugger or fire up the executable directly
 7. congrats, you've now compiled your very own build of the Beerist which can be hosted on any Machine!
+
+
+## Linux
+
+### REQUIREMENTS
+
+- GCC installation that supports C++ 17
+- CMake 3.22
+- CURL to be installed on your machine
+- git
